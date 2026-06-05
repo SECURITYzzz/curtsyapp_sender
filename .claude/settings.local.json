@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import functions; import fonts; import db; print\\('OK: functions, fonts, db'\\)\")",
+      "Bash(python -c \"from curtsyapp_sender import CurtsyappSender; print\\('OK: curtsyapp_sender'\\)\")",
+      "Bash(python -c \"from main import App; print\\('OK: main'\\)\")",
+      "Bash(python -c \"import utils; import db; from curtsyapp_sender import CurtsyappSender; from main import App; print\\('All imports OK'\\)\")",
+      "Bash(python -c \"from main import App; from curtsyapp_sender import CurtsyappSender; print\\('All imports OK'\\)\")",
+      "Bash(python -c \"from main import App; print\\('OK'\\)\")"
+    ]
+  }
+}
